@@ -176,6 +176,24 @@ the list against the ad group keywords and the Keyword Planner ideas before addi
   `segments.search_term_match_type`. PMax and AI Max terms come from other resources (07, section 2).
 - **Classify by whole word**, never by substring ("art" matches inside "smart watch").
 
+### Compare submitted forms and qualified leads separately
+
+When the campaign optimizes for form submissions but the sales team tracks qualification, label the conversion
+column before classifying terms. Use the same campaign, date range and attribution scope for all totals. If
+qualification data cannot be matched at the search-term level, report it at the level available and leave
+search-term qualification unknown. Check the reporting and sales follow-up lag before interpreting a zero.
+
+- Calculate cost per qualified lead as total visible spend divided by total qualified leads. Include the spend
+  from visible rows with zero qualified leads. Leave the row-level ratio undefined when the denominator is zero.
+- Separate irrelevant queries from relevant queries with poor or uncertain results. Use the offer to justify a
+  negative. For an ambiguous query with a qualified lead, consider qualifying ad copy or a form question and
+  evaluate a matured follow-up period before proposing an exclusion.
+- Compare candidate negatives with known-good queries from the full history, including the expected matches
+  when a service advertises a free estimate. The visible export is a sample of reportable traffic.
+
+The [fictional local-service exercise](https://gist.github.com/rrishijain/8cfb960eb861f6baec0d71d05dae92da)
+has a 12-row CSV with submitted forms and qualified leads for practicing these checks without account access.
+
 ---
 
 ## 6. N-grams and mining
